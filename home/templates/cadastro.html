@@ -1,0 +1,99 @@
+<h1>Cadastro</h1>
+
+<form action="/cadastro/" method="POST">
+    {% csrf_token %}
+    
+    <label>Email:</label>
+    <input type="email" name="email">
+    <br><br>
+
+    <label>Senha:</label>
+    <input type="password" name="senha">
+    <br><br>
+
+    <button type="submit">Cadastre-se Aqui</button>
+</form>
+<style>
+body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #DB0007, #041E42);
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+
+        /* Container do formulário */
+        form {
+            background: #ffffff;
+            padding: 35px 40px;
+            border-radius: 14px;
+            width: 330px;
+            box-shadow: 0 6px 25px rgba(0,0,0,0.25);
+            border-top: 6px solid #DB0007; /* barra vermelha estilo camisa */
+            border-bottom: 6px solid #FFCC00; /* detalhe dourado */
+            animation: fadeIn 0.7s ease;
+        }
+
+        /* Título estilo Arsenal */
+        h1 {
+            position: absolute;
+            top: 30px;
+            text-align: center;
+            font-size: 40px;
+            font-weight: bold;
+            color: #FFCC00;
+            text-shadow: 0px 5px 12px rgba(0,0,0,0.4);
+        }
+
+        label {
+            font-weight: bold;
+            color: #041E42;
+            font-size: 15px;
+        }
+
+        input {
+            width: 100%;
+            padding: 11px;
+            margin-top: 5px;
+            margin-bottom: 18px;
+            border-radius: 6px;
+            border: 2px solid #041E42;
+            font-size: 15px;
+            transition: 0.25s;
+        }
+
+        input:focus {
+            border-color: #DB0007;
+            box-shadow: 0 0 6px rgba(219,0,7,0.5);
+            outline: none;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            background: #DB0007;
+            color: white;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: 0.3s;
+            border-bottom: 3px solid #041E42;
+        }
+
+        button:hover {
+            background: #a40006;
+        }
+
+        /* animação */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.97); }
+            to { opacity: 1; transform: scale(1); }
+        }
+    </style>
